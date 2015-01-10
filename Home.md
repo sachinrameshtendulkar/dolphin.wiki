@@ -1,7 +1,7 @@
 # Welcome to the dolphin wiki!
 
  
-cid:image001.jpg@01CB145A.AB0E3BC0
+
 I remember my dad teaching me the power of language at a very young age. Not only did my dad understand that specific words affect our mental pictures, but he understood words are a powerful programming factor in lifelong success.
 One particularly interesting event occurred when I was eight. As a kid, I was always climbing trees, poles, and literally hanging around upside down from the rafters of our lake house. So, it came to no surprise for my dad to find me at the top of a 30-foot tree swinging back and forth. My little eight-year-old brain didn't realize the tree could break or I could get hurt. I just thought it was fun to be up so high.
 My older cousin, Tammy, was also in the same tree. She was hanging on the first big limb, about ten feet below me. Tammy's mother also noticed us at the exact time my dad did. About that time a huge gust of wind came over the tree. I could hear the leaves start to rattle and the tree begin to sway. I remember my dad's voice over the wind yell, "Bart, Hold on tightly." So I did. The next thing I know, I heard Tammy screaming at the top of her lungs, laying flat on the ground. She had fallen out of the tree.
@@ -46,5 +46,15 @@ Likely result:          Watches more television.
 Better language:    "I read too much television makes people stupid. You might find yourself turning that TV off and picking up one of those books more often!"
  
 Exercise: Take a moment to write down all the phrases you use on a daily basis or any Toxic self-talk that you have noticed yourself using. Write these phrases down so you will begin to catch yourself as they occur and change them.
-cid:image004.jpg@01CB145A.AB0E3BC0
+Solutions) is a free Indian Operating System which based on GNU/Linux distribution developed by C-DAC (Centre for Development of Advanced Computing) derived from Debian for enhancing the use of Free/ Open Source Software throughout India. BOSS makes it easier for Microsoft Windows user to migrate to GNU/Linux platform, by providing outstanding features like bulk document converter, presentation tool and also features like plug and play.  
 
+BOSS is customized for the ease of use in Educational Domains (schools & colleges) and variants are available to suit Enterprise users (Server Edition).
+
+BOSSGNU/Linux - a key deliverable of NRCFOSS has upgraded from Entry level server to advanced server. It supports Intel and AMD x86/x86-64 architecture. BOSS GNU/Linux advanced server has unique features such as Web server, proxy server, Database server, Mail server, Network server, File and Print server, SMS server, LDAP server. BOSS GNU/Linux advanced server is comprised with administration tool such as webmin which is a web based interface, Gadmin, PHP myadmin,  PHP LDAP admin,  PG admin. 
+
+BOSS GNU/Linux Version 3.0 is coupled with GNOME and KDE Desktop Environment with wide Indian language support & packages, relevant for use in the Government domain. Currently BOSS GNU/Linux Desktop is available in almost all the Indian Languages such as Assamese, Bengali, Gujarati, Hindi, Kannada, Malayalam, Marathi, Oriya, Punjabi, Sanskrit, Tamil, Telugu, Bodo, Urdu, Kashmiri, Maithili, Konkani, Manipuri  which will enable the mainly non-English literate users in the country to be exposed to ICT and to use the computer more effectively.
+
+The accessibility of BOSS Linux will have a constructive impact on the digital divide in India as more people can now have access to software in their local language to use the Internet and other information and communications technology (ICT) facilities. Community Information centers (CIC’s) and internet cafes will also benefit from BOSS GNU/Linux as this software can be utilized to power these outlets and is affordable and easy to install, use and support. 
+Four states viz. Tamilnadu, Kerala, Bihar and Chhattisgadh have decided to cover e-governance system with BOSS.
+
+Download BOSS version 3.0, with GNOME 2.20 ,KDE 3.5 with Kernel 2.6.22-3-486 is the latest version of BOSS GNU/Linux: 
